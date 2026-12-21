@@ -1,5 +1,12 @@
 # Product Requirements Document (PRD): OrbitDrop — Contextual Radial File Converter & Web3 Utility
 
+> **Navigasi Dokumentasi Teknis & Evaluasi HRD (Terpisah per Topik):**
+> - [Ringkasan Eksekutif HRD & Kompetensi Lintas Sektor](docs/01-ringkasan-hrd-dan-kompetensi.md)
+> - [Matriks Penyesuaian Fundamental & Konsep Dasar](docs/02-matriks-penyesuaian-obsidian.md)
+> - [Arsitektur Sistem & System Design (`ORBT v1`, IPC Security, Resource Controls)](docs/03-arsitektur-dan-system-design.md)
+> - [Audit Keamanan, Anti-Slop & Hasil Pengujian (Vitest + Playwright E2E)](docs/04-audit-keamanan-dan-pengujian.md)
+> - [Kebijakan Keamanan (`SECURITY.md`)](SECURITY.md) · [Panduan Kontribusi (`CONTRIBUTING.md`)](CONTRIBUTING.md) · [Arah Desain (`DESIGN.md`)](DESIGN.md)
+
 |**Informasi Dokumen**|**Rincian Spesifikasi**|
 |---|---|
 |**Nama Produk (Working Title)**|**OrbitDrop**|
